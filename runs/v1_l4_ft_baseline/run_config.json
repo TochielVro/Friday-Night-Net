@@ -1,0 +1,79 @@
+{
+  "version": "v1_l4_pre_snapping",
+  "experiment": {
+    "run_name": "v1_l4_ft_baseline",
+    "seed": 42,
+    "pretrained_checkpoint": "/content/drive/MyDrive/AutoOsu_Colab/checkpoints/osu_model_v2.pt",
+    "target_gpu": "NVIDIA L4 (24 GB)"
+  },
+  "model": {
+    "bp_emb_dim": 32,
+    "bn_emb_dim": 16,
+    "diff_emb_dim": 16,
+    "np_hidden_size": 256,
+    "np_num_layers": 2,
+    "ns_pre_proj_size": 32,
+    "ns_hidden_size": 256,
+    "ns_num_layers": 2,
+    "action_emb_dim": 32
+  },
+  "data": {
+    "split_strategy": "by_song",
+    "train_ratio": 0.85,
+    "windows_per_epoch": 3,
+    "val_deterministic": true,
+    "num_workers": 2,
+    "pin_memory": true
+  },
+  "training": {
+    "optimizer": "adamw",
+    "lr": 0.0001,
+    "lr_backbone": 2e-05,
+    "freeze_cnn_epochs": 3,
+    "weight_decay": 0.01,
+    "batch_size": 8,
+    "num_epochs": 25,
+    "grad_clip_norm": 1.0,
+    "scheduler": "plateau",
+    "scheduler_factor": 0.5,
+    "scheduler_patience": 2,
+    "min_lr": 1e-06,
+    "early_stopping_patience": 5,
+    "precision": "fp32"
+  },
+  "loss": {
+    "np_fl_gamma": 2.0,
+    "np_fl_weight": 0.8,
+    "ns_fl_gamma": 3.0,
+    "ns_fl_weight": 0.5,
+    "np_loss_multiplier": 7.0,
+    "domain_weights": null,
+    "hold_boost_weight": 1.0
+  },
+  "future_hooks": {
+    "snapping_enabled": false,
+    "snap_grid_subdivision": 4,
+    "max_heads_per_sec": null,
+    "chord_thinning": false,
+    "note_shift_ms": 0.0
+  },
+  "hardware": {
+    "device": "cuda",
+    "gpu_name": "NVIDIA L4",
+    "vram_mb": 22563
+  },
+  "datasetSplit": {
+    "strategy": "by_song",
+    "total_charts": 75,
+    "train_charts": 64,
+    "val_charts": 11,
+    "train_songs_count": 17,
+    "val_songs_count": 3,
+    "train_windows_per_epoch": 192,
+    "val_songs": [
+      "42340",
+      "867",
+      "884"
+    ]
+  }
+}

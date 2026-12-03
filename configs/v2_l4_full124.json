@@ -1,0 +1,62 @@
+{
+  "version": "v2_l4_full124_pre_snapping",
+  "experiment": {
+    "run_name": "v2_l4_ft_full124",
+    "seed": 42,
+    "pretrained_checkpoint": "/content/drive/MyDrive/AutoOsu_Colab/checkpoints/osu_model_v2.pt",
+    "target_gpu": "NVIDIA L4 (24 GB)"
+  },
+  "model": {
+    "bp_emb_dim": 32,
+    "bn_emb_dim": 16,
+    "diff_emb_dim": 16,
+    "np_hidden_size": 256,
+    "np_num_layers": 2,
+    "ns_pre_proj_size": 32,
+    "ns_hidden_size": 256,
+    "ns_num_layers": 2,
+    "action_emb_dim": 32
+  },
+  "data": {
+    "split_strategy": "by_song",
+    "train_ratio": 0.85,
+    "windows_per_epoch": 3,
+    "val_windows_per_chart": 3,
+    "val_deterministic": true,
+    "lane_mirror_augment": true,
+    "num_workers": 2,
+    "pin_memory": true
+  },
+  "training": {
+    "optimizer": "adamw",
+    "lr": 0.00003,
+    "lr_backbone": 0.00001,
+    "freeze_cnn_epochs": 2,
+    "weight_decay": 0.02,
+    "batch_size": 8,
+    "num_epochs": 25,
+    "grad_clip_norm": 1.0,
+    "scheduler": "plateau",
+    "scheduler_factor": 0.5,
+    "scheduler_patience": 2,
+    "min_lr": 0.000001,
+    "early_stopping_patience": 6,
+    "precision": "fp32"
+  },
+  "loss": {
+    "np_fl_gamma": 2.0,
+    "np_fl_weight": 0.8,
+    "ns_fl_gamma": 3.0,
+    "ns_fl_weight": 0.5,
+    "np_loss_multiplier": 7.0,
+    "domain_weights": null,
+    "hold_boost_weight": 1.0
+  },
+  "future_hooks": {
+    "snapping_enabled": false,
+    "snap_grid_subdivision": 4,
+    "max_heads_per_sec": null,
+    "chord_thinning": false,
+    "note_shift_ms": 0.0
+  }
+}

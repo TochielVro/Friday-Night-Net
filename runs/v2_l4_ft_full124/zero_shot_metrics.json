@@ -1,0 +1,13 @@
+{
+  "valid_np_loss": 0.01686,
+  "valid_ns_loss": 0.09765,
+  "valid_total_loss": 0.215673,
+  "onset_f1": 0.850074,
+  "onset_precision": 0.846154,
+  "onset_recall": 0.854031,
+  "onset_best_threshold": 0.4102,
+  "action_acc_all": 0.960808,
+  "action_acc_notes": 0.308972,
+  "unique_pred_tokens": 169,
+  "unique_gt_tokens": 201
+}

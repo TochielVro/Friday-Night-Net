@@ -1,0 +1,35 @@
+{
+  "run_name": "v1_l4_ft_baseline",
+  "version": "v1_l4_pre_snapping",
+  "zero_shot": {
+    "valid_np_loss": 0.026486,
+    "valid_ns_loss": 0.064968,
+    "valid_total_loss": 0.25037,
+    "onset_f1": 0.600539,
+    "onset_precision": 0.579605,
+    "onset_recall": 0.623043,
+    "onset_best_threshold": 0.5735,
+    "action_acc_all": 0.967455,
+    "action_acc_notes": 0.114094,
+    "unique_pred_tokens": 22,
+    "unique_gt_tokens": 24
+  },
+  "fine_tuned": {
+    "best_epoch": 1,
+    "val_songs_count": 3,
+    "val_charts_count": 11,
+    "valid_np_loss": 0.011317,
+    "valid_ns_loss": 0.044875,
+    "valid_total_loss": 0.124091,
+    "onset_f1": 0.667341,
+    "onset_precision": 0.608856,
+    "onset_recall": 0.738255,
+    "onset_best_threshold": 0.4429,
+    "action_acc_all": 0.972515,
+    "action_acc_notes": 0.155481,
+    "unique_gt_tokens": 24,
+    "unique_pred_tokens": 16,
+    "pred_note_frames": 701,
+    "gt_note_frames": 894
+  }
+}

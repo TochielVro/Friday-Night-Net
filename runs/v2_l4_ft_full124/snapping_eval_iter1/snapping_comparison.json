@@ -1,0 +1,602 @@
+{
+  "run_name": "v2_l4_ft_full124",
+  "elapsed_s": 251.04,
+  "val_songs": [
+    "2215538",
+    "2508953",
+    "2527334",
+    "2570112",
+    "2570715",
+    "2588413"
+  ],
+  "val_charts_evaluated": 11,
+  "config": {
+    "subdivision": 4,
+    "hamming_window": 3,
+    "onset_threshold": 0.4755,
+    "max_chord_size": 2,
+    "note_shift_ms": 0.0,
+    "allow_triplets": false
+  },
+  "summary": {
+    "GT": {
+      "onset_tol_20ms": {
+        "micro_tp": 7423,
+        "micro_fp": 0,
+        "micro_fn": 0,
+        "micro_precision": 1.0,
+        "micro_recall": 1.0,
+        "micro_f1": 1.0,
+        "macro_precision": 1.0,
+        "macro_recall": 1.0,
+        "macro_f1": 1.0
+      },
+      "onset_tol_45ms": {
+        "micro_tp": 7423,
+        "micro_fp": 0,
+        "micro_fn": 0,
+        "micro_precision": 1.0,
+        "micro_recall": 1.0,
+        "micro_f1": 1.0,
+        "macro_precision": 1.0,
+        "macro_recall": 1.0,
+        "macro_f1": 1.0
+      },
+      "grid_alignment": {
+        "median_error_ms": 0.5458,
+        "p95_error_ms": 1.0,
+        "pct_on_grid_lt_1ms": 95.23
+      },
+      "structural_integrity": {
+        "orphan_hold_starts": 0,
+        "orphan_hold_ends": 0,
+        "micro_holds": 17,
+        "same_lane_overlaps": 0,
+        "total_defects": 17
+      },
+      "gameplay_profile": {
+        "total_heads": 12523,
+        "gt_total_heads": 12523,
+        "heads_ratio_vs_gt": 1.0,
+        "hold_ratio_pct": 17.18,
+        "mean_nps_weighted": 8.836,
+        "mean_nps_macro": 8.064,
+        "peak_nps_1s_mean": 14.64,
+        "peak_nps_1s_max": 25.0,
+        "lane_pct": [
+          24.77,
+          25.2,
+          25.32,
+          24.71
+        ],
+        "lane_max_dev_from_25_pct": 0.32,
+        "chord_pct": {
+          "1": 44.86,
+          "2": 42.13,
+          "3": 12.46,
+          "4": 0.55
+        }
+      }
+    },
+    "A_raw": {
+      "onset_tol_20ms": {
+        "micro_tp": 6000,
+        "micro_fp": 209,
+        "micro_fn": 1423,
+        "micro_precision": 0.966339,
+        "micro_recall": 0.808299,
+        "micro_f1": 0.880282,
+        "macro_precision": 0.94474,
+        "macro_recall": 0.800808,
+        "macro_f1": 0.865836
+      },
+      "onset_tol_45ms": {
+        "micro_tp": 6000,
+        "micro_fp": 209,
+        "micro_fn": 1423,
+        "micro_precision": 0.966339,
+        "micro_recall": 0.808299,
+        "micro_f1": 0.880282,
+        "macro_precision": 0.94474,
+        "macro_recall": 0.800808,
+        "macro_f1": 0.865836
+      },
+      "grid_alignment": {
+        "median_error_ms": 2.5462,
+        "p95_error_ms": 5.0934,
+        "pct_on_grid_lt_1ms": 18.72
+      },
+      "structural_integrity": {
+        "orphan_hold_starts": 0,
+        "orphan_hold_ends": 0,
+        "micro_holds": 0,
+        "same_lane_overlaps": 0,
+        "total_defects": 0
+      },
+      "gameplay_profile": {
+        "total_heads": 10561,
+        "gt_total_heads": 12523,
+        "heads_ratio_vs_gt": 0.8433,
+        "hold_ratio_pct": 0.0,
+        "mean_nps_weighted": 7.452,
+        "mean_nps_macro": 7.088,
+        "peak_nps_1s_mean": 14.64,
+        "peak_nps_1s_max": 20.0,
+        "lane_pct": [
+          26.73,
+          23.87,
+          23.09,
+          26.3
+        ],
+        "lane_max_dev_from_25_pct": 1.91,
+        "chord_pct": {
+          "1": 38.91,
+          "2": 52.1,
+          "3": 8.97,
+          "4": 0.02
+        }
+      }
+    },
+    "B_posthoc": {
+      "onset_tol_20ms": {
+        "micro_tp": 5993,
+        "micro_fp": 212,
+        "micro_fn": 1430,
+        "micro_precision": 0.965834,
+        "micro_recall": 0.807356,
+        "micro_f1": 0.879513,
+        "macro_precision": 0.944884,
+        "macro_recall": 0.800385,
+        "macro_f1": 0.865648
+      },
+      "onset_tol_45ms": {
+        "micro_tp": 5999,
+        "micro_fp": 206,
+        "micro_fn": 1424,
+        "micro_precision": 0.966801,
+        "micro_recall": 0.808164,
+        "micro_f1": 0.880393,
+        "macro_precision": 0.945335,
+        "macro_recall": 0.800754,
+        "macro_f1": 0.866053
+      },
+      "grid_alignment": {
+        "median_error_ms": 0.0,
+        "p95_error_ms": 0.0,
+        "pct_on_grid_lt_1ms": 100.0
+      },
+      "structural_integrity": {
+        "orphan_hold_starts": 0,
+        "orphan_hold_ends": 0,
+        "micro_holds": 0,
+        "same_lane_overlaps": 0,
+        "total_defects": 0
+      },
+      "gameplay_profile": {
+        "total_heads": 9995,
+        "gt_total_heads": 12523,
+        "heads_ratio_vs_gt": 0.7981,
+        "hold_ratio_pct": 0.0,
+        "mean_nps_weighted": 7.053,
+        "mean_nps_macro": 6.732,
+        "peak_nps_1s_mean": 13.82,
+        "peak_nps_1s_max": 18.0,
+        "lane_pct": [
+          27.02,
+          23.8,
+          22.79,
+          26.38
+        ],
+        "lane_max_dev_from_25_pct": 2.21,
+        "chord_pct": {
+          "1": 38.92,
+          "2": 61.08,
+          "3": 0.0,
+          "4": 0.0
+        }
+      }
+    },
+    "C_guided_np": {
+      "onset_tol_20ms": {
+        "micro_tp": 6401,
+        "micro_fp": 330,
+        "micro_fn": 1022,
+        "micro_precision": 0.950973,
+        "micro_recall": 0.86232,
+        "micro_f1": 0.904479,
+        "macro_precision": 0.928585,
+        "macro_recall": 0.848018,
+        "macro_f1": 0.884649
+      },
+      "onset_tol_45ms": {
+        "micro_tp": 6407,
+        "micro_fp": 324,
+        "micro_fn": 1016,
+        "micro_precision": 0.951865,
+        "micro_recall": 0.863128,
+        "micro_f1": 0.905327,
+        "macro_precision": 0.928987,
+        "macro_recall": 0.848387,
+        "macro_f1": 0.885034
+      },
+      "grid_alignment": {
+        "median_error_ms": 0.0,
+        "p95_error_ms": 0.0,
+        "pct_on_grid_lt_1ms": 100.0
+      },
+      "structural_integrity": {
+        "orphan_hold_starts": 0,
+        "orphan_hold_ends": 0,
+        "micro_holds": 0,
+        "same_lane_overlaps": 0,
+        "total_defects": 0
+      },
+      "gameplay_profile": {
+        "total_heads": 10339,
+        "gt_total_heads": 12523,
+        "heads_ratio_vs_gt": 0.8256,
+        "hold_ratio_pct": 0.0,
+        "mean_nps_weighted": 7.295,
+        "mean_nps_macro": 6.789,
+        "peak_nps_1s_mean": 12.64,
+        "peak_nps_1s_max": 18.0,
+        "lane_pct": [
+          26.47,
+          23.94,
+          23.61,
+          25.98
+        ],
+        "lane_max_dev_from_25_pct": 1.47,
+        "chord_pct": {
+          "1": 46.4,
+          "2": 53.6,
+          "3": 0.0,
+          "4": 0.0
+        }
+      }
+    }
+  },
+  "per_chart": [
+    {
+      "chart": "2215538-143-4",
+      "song_id": "2215538",
+      "bpm": 164.0,
+      "offset_ms": 269.97,
+      "duration_s": 89.45,
+      "gt_heads": 351,
+      "A_raw": {
+        "heads": 495,
+        "f1_20ms": 0.8445,
+        "f1_45ms": 0.8445,
+        "on_grid_pct": 22.2,
+        "defects": 0
+      },
+      "B_posthoc": {
+        "heads": 495,
+        "f1_20ms": 0.8445,
+        "f1_45ms": 0.8445,
+        "on_grid_pct": 100.0,
+        "defects": 0
+      },
+      "C_guided_np": {
+        "heads": 239,
+        "f1_20ms": 0.8059,
+        "f1_45ms": 0.8059,
+        "on_grid_pct": 100.0,
+        "defects": 0,
+        "peaks_raw": 238,
+        "peaks_snapped": 238
+      }
+    },
+    {
+      "chart": "2215538-201-4",
+      "song_id": "2215538",
+      "bpm": 164.0,
+      "offset_ms": 269.97,
+      "duration_s": 89.45,
+      "gt_heads": 568,
+      "A_raw": {
+        "heads": 529,
+        "f1_20ms": 0.8022,
+        "f1_45ms": 0.8022,
+        "on_grid_pct": 20.2,
+        "defects": 0
+      },
+      "B_posthoc": {
+        "heads": 529,
+        "f1_20ms": 0.8022,
+        "f1_45ms": 0.8022,
+        "on_grid_pct": 100.0,
+        "defects": 0
+      },
+      "C_guided_np": {
+        "heads": 591,
+        "f1_20ms": 0.882,
+        "f1_45ms": 0.882,
+        "on_grid_pct": 100.0,
+        "defects": 0,
+        "peaks_raw": 351,
+        "peaks_snapped": 351
+      }
+    },
+    {
+      "chart": "2215538-301-4",
+      "song_id": "2215538",
+      "bpm": 164.0,
+      "offset_ms": 269.97,
+      "duration_s": 89.45,
+      "gt_heads": 908,
+      "A_raw": {
+        "heads": 787,
+        "f1_20ms": 0.9265,
+        "f1_45ms": 0.9265,
+        "on_grid_pct": 21.7,
+        "defects": 0
+      },
+      "B_posthoc": {
+        "heads": 783,
+        "f1_20ms": 0.9275,
+        "f1_45ms": 0.9275,
+        "on_grid_pct": 100.0,
+        "defects": 0
+      },
+      "C_guided_np": {
+        "heads": 817,
+        "f1_20ms": 0.9395,
+        "f1_45ms": 0.9395,
+        "on_grid_pct": 100.0,
+        "defects": 0,
+        "peaks_raw": 445,
+        "peaks_snapped": 445
+      }
+    },
+    {
+      "chart": "2215538-395-4",
+      "song_id": "2215538",
+      "bpm": 164.0,
+      "offset_ms": 269.97,
+      "duration_s": 89.45,
+      "gt_heads": 1217,
+      "A_raw": {
+        "heads": 962,
+        "f1_20ms": 0.8841,
+        "f1_45ms": 0.8841,
+        "on_grid_pct": 20.6,
+        "defects": 0
+      },
+      "B_posthoc": {
+        "heads": 872,
+        "f1_20ms": 0.8859,
+        "f1_45ms": 0.8859,
+        "on_grid_pct": 100.0,
+        "defects": 0
+      },
+      "C_guided_np": {
+        "heads": 876,
+        "f1_20ms": 0.8921,
+        "f1_45ms": 0.8921,
+        "on_grid_pct": 100.0,
+        "defects": 0,
+        "peaks_raw": 464,
+        "peaks_snapped": 464
+      }
+    },
+    {
+      "chart": "2508953-345-4",
+      "song_id": "2508953",
+      "bpm": 196.0,
+      "offset_ms": 164.97,
+      "duration_s": 212.65,
+      "gt_heads": 2610,
+      "A_raw": {
+        "heads": 1533,
+        "f1_20ms": 0.87,
+        "f1_45ms": 0.87,
+        "on_grid_pct": 21.1,
+        "defects": 0
+      },
+      "B_posthoc": {
+        "heads": 1505,
+        "f1_20ms": 0.8675,
+        "f1_45ms": 0.87,
+        "on_grid_pct": 100.0,
+        "defects": 0
+      },
+      "C_guided_np": {
+        "heads": 1945,
+        "f1_20ms": 0.9258,
+        "f1_45ms": 0.9281,
+        "on_grid_pct": 100.0,
+        "defects": 0,
+        "peaks_raw": 1255,
+        "peaks_snapped": 1255
+      }
+    },
+    {
+      "chart": "2527334-330-4",
+      "song_id": "2527334",
+      "bpm": 165.0,
+      "offset_ms": 982.73,
+      "duration_s": 329.04,
+      "gt_heads": 2756,
+      "A_raw": {
+        "heads": 2608,
+        "f1_20ms": 0.8931,
+        "f1_45ms": 0.8931,
+        "on_grid_pct": 26.7,
+        "defects": 0
+      },
+      "B_posthoc": {
+        "heads": 2451,
+        "f1_20ms": 0.8908,
+        "f1_45ms": 0.8927,
+        "on_grid_pct": 100.0,
+        "defects": 0
+      },
+      "C_guided_np": {
+        "heads": 2507,
+        "f1_20ms": 0.9098,
+        "f1_45ms": 0.9117,
+        "on_grid_pct": 100.0,
+        "defects": 0,
+        "peaks_raw": 1475,
+        "peaks_snapped": 1475
+      }
+    },
+    {
+      "chart": "2570112-117-4",
+      "song_id": "2570112",
+      "bpm": 72.0,
+      "offset_ms": 1984.93,
+      "duration_s": 58.21,
+      "gt_heads": 53,
+      "A_raw": {
+        "heads": 49,
+        "f1_20ms": 0.8235,
+        "f1_45ms": 0.8235,
+        "on_grid_pct": 0.0,
+        "defects": 0
+      },
+      "B_posthoc": {
+        "heads": 49,
+        "f1_20ms": 0.8235,
+        "f1_45ms": 0.8235,
+        "on_grid_pct": 100.0,
+        "defects": 0
+      },
+      "C_guided_np": {
+        "heads": 55,
+        "f1_20ms": 0.8333,
+        "f1_45ms": 0.8333,
+        "on_grid_pct": 100.0,
+        "defects": 0,
+        "peaks_raw": 55,
+        "peaks_snapped": 55
+      }
+    },
+    {
+      "chart": "2570715-370-4",
+      "song_id": "2570715",
+      "bpm": 170.0,
+      "offset_ms": 175.0,
+      "duration_s": 185.87,
+      "gt_heads": 2042,
+      "A_raw": {
+        "heads": 1514,
+        "f1_20ms": 0.8981,
+        "f1_45ms": 0.8981,
+        "on_grid_pct": 24.4,
+        "defects": 0
+      },
+      "B_posthoc": {
+        "heads": 1356,
+        "f1_20ms": 0.8981,
+        "f1_45ms": 0.8981,
+        "on_grid_pct": 100.0,
+        "defects": 0
+      },
+      "C_guided_np": {
+        "heads": 1346,
+        "f1_20ms": 0.9274,
+        "f1_45ms": 0.9274,
+        "on_grid_pct": 100.0,
+        "defects": 0,
+        "peaks_raw": 1100,
+        "peaks_snapped": 1100
+      }
+    },
+    {
+      "chart": "2588413-187-4",
+      "song_id": "2588413",
+      "bpm": 200.0,
+      "offset_ms": 267.45,
+      "duration_s": 91.21,
+      "gt_heads": 419,
+      "A_raw": {
+        "heads": 408,
+        "f1_20ms": 0.7867,
+        "f1_45ms": 0.7867,
+        "on_grid_pct": 0.0,
+        "defects": 0
+      },
+      "B_posthoc": {
+        "heads": 408,
+        "f1_20ms": 0.7867,
+        "f1_45ms": 0.7867,
+        "on_grid_pct": 100.0,
+        "defects": 0
+      },
+      "C_guided_np": {
+        "heads": 360,
+        "f1_20ms": 0.8122,
+        "f1_45ms": 0.8122,
+        "on_grid_pct": 100.0,
+        "defects": 0,
+        "peaks_raw": 342,
+        "peaks_snapped": 342
+      }
+    },
+    {
+      "chart": "2588413-271-4",
+      "song_id": "2588413",
+      "bpm": 200.0,
+      "offset_ms": 267.45,
+      "duration_s": 91.21,
+      "gt_heads": 705,
+      "A_raw": {
+        "heads": 718,
+        "f1_20ms": 0.8825,
+        "f1_45ms": 0.8825,
+        "on_grid_pct": 0.0,
+        "defects": 0
+      },
+      "B_posthoc": {
+        "heads": 718,
+        "f1_20ms": 0.8825,
+        "f1_45ms": 0.8825,
+        "on_grid_pct": 100.0,
+        "defects": 0
+      },
+      "C_guided_np": {
+        "heads": 769,
+        "f1_20ms": 0.8934,
+        "f1_45ms": 0.8934,
+        "on_grid_pct": 100.0,
+        "defects": 0,
+        "peaks_raw": 481,
+        "peaks_snapped": 481
+      }
+    },
+    {
+      "chart": "2588413-353-4",
+      "song_id": "2588413",
+      "bpm": 200.0,
+      "offset_ms": 267.45,
+      "duration_s": 91.21,
+      "gt_heads": 894,
+      "A_raw": {
+        "heads": 958,
+        "f1_20ms": 0.9131,
+        "f1_45ms": 0.9131,
+        "on_grid_pct": 0.0,
+        "defects": 0
+      },
+      "B_posthoc": {
+        "heads": 829,
+        "f1_20ms": 0.9131,
+        "f1_45ms": 0.9131,
+        "on_grid_pct": 100.0,
+        "defects": 0
+      },
+      "C_guided_np": {
+        "heads": 834,
+        "f1_20ms": 0.9097,
+        "f1_45ms": 0.9097,
+        "on_grid_pct": 100.0,
+        "defects": 0,
+        "peaks_raw": 525,
+        "peaks_snapped": 525
+      }
+    }
+  ]
+}

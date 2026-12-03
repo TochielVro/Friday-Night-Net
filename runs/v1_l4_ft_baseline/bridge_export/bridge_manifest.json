@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 1,
+  "version": "v1_l4_pre_snapping",
+  "runName": "v1_l4_ft_baseline",
+  "model": "default",
+  "modelClass": "OsuModel",
+  "pretrainedSource": "osu_model_v2.pt",
+  "checkpointFile": "best_finetuned.pt",
+  "checkpointSha256": "253c20815a9c69a5877f04807cf9d03b70c6593da1dfd8963e97d03a37b784c6",
+  "bestEpoch": 1,
+  "hardware": {
+    "device": "cuda",
+    "gpu_name": "NVIDIA L4",
+    "vram_mb": 22563
+  },
+  "datasetSplit": {
+    "strategy": "by_song",
+    "total_charts": 75,
+    "train_charts": 64,
+    "val_charts": 11,
+    "train_songs_count": 17,
+    "val_songs_count": 3,
+    "train_windows_per_epoch": 192,
+    "val_songs": [
+      "42340",
+      "867",
+      "884"
+    ]
+  },
+  "futureHooks": {
+    "snapping_enabled": false,
+    "snap_grid_subdivision": 4,
+    "max_heads_per_sec": null,
+    "chord_thinning": false,
+    "note_shift_ms": 0.0
+  },
+  "comparison": {
+    "zeroShot": {
+      "valid_np_loss": 0.026486,
+      "valid_ns_loss": 0.064968,
+      "valid_total_loss": 0.25037,
+      "onset_f1": 0.600539,
+      "onset_precision": 0.579605,
+      "onset_recall": 0.623043,
+      "onset_best_threshold": 0.5735,
+      "action_acc_all": 0.967455,
+      "action_acc_notes": 0.114094,
+      "unique_pred_tokens": 22,
+      "unique_gt_tokens": 24
+    },
+    "bestFineTuned": {
+      "valid_np_loss": 0.011317,
+      "valid_ns_loss": 0.044875,
+      "valid_total_loss": 0.124091,
+      "onset_f1": 0.667341,
+      "onset_precision": 0.608856,
+      "onset_recall": 0.738255,
+      "onset_best_threshold": 0.4429,
+      "action_acc_all": 0.972515,
+      "action_acc_notes": 0.155481,
+      "unique_pred_tokens": 16,
+      "unique_gt_tokens": 24
+    },
+    "deltas": {
+      "valid_total_loss": -0.126279,
+      "onset_f1": 0.066802,
+      "action_acc_notes": 0.041387,
+      "unique_pred_tokens": -6
+    }
+  },
+  "bridgeCommands": {
+    "copyCheckpointTarget": "D:\\Secret\\Experimentacion\\AutoOsu\\checkpoints\\v1_l4_ft_baseline_best.pt",
+    "generateAndPackage": "python -m autoosu_fnf all --audio \"D:\\Secret\\Experimentacion\\AutoOsu\\input_songs_for_generation\\Hiromitsu Kitayama - BACKLASH (Official Music Video)_TVアニメ『桃源暗鬼』第二期_日光・華厳の滝編_ オープニング主題歌(MP3_320K).mp3\" --bpm 185 --offset-ms 0 --target-stars 4.0 --model default --checkpoint \"checkpoints/v1_l4_ft_baseline_best.pt\" --song-name \"AutoOsu BACKLASH v1_l4_ft_baseline\" --mod \"autoosu-v1-l4-ft-baseline\"",
+    "driftCheck": "python bridge/scripts/drift_check.py --audio \"D:\\Secret\\Experimentacion\\AutoOsu\\input_songs_for_generation\\Hiromitsu Kitayama - BACKLASH (Official Music Video)_TVアニメ『桃源暗鬼』第二期_日光・華厳の滝編_ オープニング主題歌(MP3_320K).mp3\" --events \"bridge/out/autoosu-backlash-v1-l4-ft-baseline/autoosu-backlash-v1-l4-ft-baseline.events.json\""
+  },
+  "runDir": "/content/drive/MyDrive/AutoOsu_Colab/colab_finetuning/runs/v1_l4_ft_baseline",
+  "evaluatedSummary": {
+    "run_name": "v1_l4_ft_baseline",
+    "version": "v1_l4_pre_snapping",
+    "zero_shot": {
+      "valid_np_loss": 0.026486,
+      "valid_ns_loss": 0.064968,
+      "valid_total_loss": 0.25037,
+      "onset_f1": 0.600539,
+      "onset_precision": 0.579605,
+      "onset_recall": 0.623043,
+      "onset_best_threshold": 0.5735,
+      "action_acc_all": 0.967455,
+      "action_acc_notes": 0.114094,
+      "unique_pred_tokens": 22,
+      "unique_gt_tokens": 24
+    },
+    "fine_tuned": {
+      "best_epoch": 1,
+      "val_songs_count": 3,
+      "val_charts_count": 11,
+      "valid_np_loss": 0.011317,
+      "valid_ns_loss": 0.044875,
+      "valid_total_loss": 0.124091,
+      "onset_f1": 0.667341,
+      "onset_precision": 0.608856,
+      "onset_recall": 0.738255,
+      "onset_best_threshold": 0.4429,
+      "action_acc_all": 0.972515,
+      "action_acc_notes": 0.155481,
+      "unique_gt_tokens": 24,
+      "unique_pred_tokens": 16,
+      "pred_note_frames": 701,
+      "gt_note_frames": 894
+    }
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "version": "v2_l4_full124_pre_snapping",
+  "runName": "v2_l4_ft_full124",
+  "model": "default",
+  "modelClass": "OsuModel",
+  "pretrainedSource": "osu_model_v2.pt",
+  "checkpointFile": "best_finetuned.pt",
+  "checkpointSha256": "5cf961aefbe4f153bf5ea045b8f039d36d19b1264f932d2243232bbdca52df3e",
+  "bestEpoch": 12,
+  "hardware": {
+    "device": "cuda",
+    "gpu_name": "NVIDIA L4",
+    "vram_mb": 22563
+  },
+  "datasetSplit": {
+    "strategy": "by_song",
+    "total_charts": 124,
+    "train_charts": 113,
+    "val_charts": 11,
+    "train_songs_count": 34,
+    "val_songs_count": 6,
+    "train_windows_per_epoch": 339,
+    "val_windows_total": 33,
+    "lane_mirror_augment": true,
+    "val_songs": [
+      "2215538",
+      "2508953",
+      "2527334",
+      "2570112",
+      "2570715",
+      "2588413"
+    ]
+  },
+  "futureHooks": {
+    "snapping_enabled": false,
+    "snap_grid_subdivision": 4,
+    "max_heads_per_sec": null,
+    "chord_thinning": false,
+    "note_shift_ms": 0.0
+  },
+  "comparison": {
+    "zeroShot": {
+      "valid_np_loss": 0.01686,
+      "valid_ns_loss": 0.09765,
+      "valid_total_loss": 0.215673,
+      "onset_f1": 0.850074,
+      "onset_precision": 0.846154,
+      "onset_recall": 0.854031,
+      "onset_best_threshold": 0.4102,
+      "action_acc_all": 0.960808,
+      "action_acc_notes": 0.308972,
+      "unique_pred_tokens": 169,
+      "unique_gt_tokens": 201
+    },
+    "bestFineTuned": {
+      "valid_np_loss": 0.009291,
+      "valid_ns_loss": 0.089513,
+      "valid_total_loss": 0.154552,
+      "onset_f1": 0.846018,
+      "onset_precision": 0.84007,
+      "onset_recall": 0.85205,
+      "onset_best_threshold": 0.4755,
+      "action_acc_all": 0.960051,
+      "action_acc_notes": 0.297683,
+      "unique_pred_tokens": 156,
+      "unique_gt_tokens": 201
+    },
+    "deltas": {
+      "valid_total_loss": -0.061121,
+      "onset_f1": -0.004056,
+      "action_acc_notes": -0.011289,
+      "unique_pred_tokens": -13
+    }
+  },
+  "bridgeCommands": {
+    "copyCheckpointTarget": "D:\\Secret\\Experimentacion\\AutoOsu\\checkpoints\\v2_l4_ft_full124_best.pt",
+    "generateAndPackage": "python -m autoosu_fnf all --audio \"D:\\Secret\\Experimentacion\\AutoOsu\\input_songs_for_generation\\Hiromitsu Kitayama - BACKLASH (Official Music Video)_TVアニメ『桃源暗鬼』第二期_日光・華厳の滝編_ オープニング主題歌(MP3_320K).mp3\" --bpm 185 --offset-ms 0 --target-stars 4.0 --model default --checkpoint \"checkpoints/v2_l4_ft_full124_best.pt\" --song-name \"AutoOsu BACKLASH v2_l4_ft_full124\" --mod \"autoosu-v2-l4-ft-full124\"",
+    "driftCheck": "python bridge/scripts/drift_check.py --audio \"D:\\Secret\\Experimentacion\\AutoOsu\\input_songs_for_generation\\Hiromitsu Kitayama - BACKLASH (Official Music Video)_TVアニメ『桃源暗鬼』第二期_日光・華厳の滝編_ オープニング主題歌(MP3_320K).mp3\" --events \"bridge/out/autoosu-backlash-v2-l4-ft-full124/autoosu-backlash-v2-l4-ft-full124.events.json\""
+  },
+  "runDir": "/content/drive/MyDrive/AutoOsu_Colab/colab_finetuning/runs/v2_l4_ft_full124",
+  "evaluatedSummary": {
+    "run_name": "v2_l4_ft_full124",
+    "version": "v2_l4_full124_pre_snapping",
+    "zero_shot": {
+      "valid_np_loss": 0.01686,
+      "valid_ns_loss": 0.09765,
+      "valid_total_loss": 0.215673,
+      "onset_f1": 0.850074,
+      "onset_precision": 0.846154,
+      "onset_recall": 0.854031,
+      "onset_best_threshold": 0.4102,
+      "action_acc_all": 0.960808,
+      "action_acc_notes": 0.308972,
+      "unique_pred_tokens": 169,
+      "unique_gt_tokens": 201
+    },
+    "fine_tuned": {
+      "best_epoch": 12,
+      "val_songs_count": 6,
+      "val_charts_count": 33,
+      "valid_np_loss": 0.009291,
+      "valid_ns_loss": 0.089513,
+      "valid_total_loss": 0.154552,
+      "onset_f1": 0.846018,
+      "onset_precision": 0.84007,
+      "onset_recall": 0.85205,
+      "onset_best_threshold": 0.4755,
+      "action_acc_all": 0.960051,
+      "action_acc_notes": 0.297683,
+      "unique_gt_tokens": 201,
+      "unique_pred_tokens": 156,
+      "pred_note_frames": 4698,
+      "gt_note_frames": 5049
+    }
+  }
+}

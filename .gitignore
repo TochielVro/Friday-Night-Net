@@ -1,0 +1,14 @@
+﻿# Datos pesados y checkpoints
+converted_cache/
+*.pt
+*.pth
+*.zip
+
+# Archivos internos y caché de Python
+.agents/
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+.pytest_cache/
